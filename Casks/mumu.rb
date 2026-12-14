@@ -1,6 +1,6 @@
 cask "mumu" do
-  version "0.1.0"
-  sha256 "27662e7cf0e18dde6b1853eafd88938dc6d70d9270ba2fcd9ceb7010224c181f"
+  version "0.2.0"
+  sha256 "147893f98d3ea1c9bef816e5a4481c353dc5f716a97f8470240e72d1c46e5b81"
 
   url "https://github.com/satyawikananda/mumu/releases/download/v#{version}/mumu-#{version}-arm64.dmg"
   name "Mumu TV"
